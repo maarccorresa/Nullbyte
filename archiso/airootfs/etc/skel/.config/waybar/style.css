@@ -1,0 +1,28 @@
+* {
+  font-family: "Noto Sans";
+  font-size: 12px;
+  min-height: 0;
+}
+
+window#waybar {
+  background: rgba(18, 18, 18, 0.94);
+  color: #e6e6e6;
+  border-bottom: 1px solid #343434;
+}
+
+#workspaces button,
+#window,
+#network,
+#pulseaudio,
+#memory,
+#cpu,
+#clock,
+#tray {
+  padding: 0 10px;
+  color: #e6e6e6;
+}
+
+#workspaces button.active {
+  color: #ff4545;
+  border-bottom: 2px solid #ff4545;
+}
