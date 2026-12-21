@@ -163,9 +163,22 @@ Nullbyte **no instal·larà plataformes ni eines de videojocs per defecte**. Cad
 - [ ] Implementar el sistema de temes.
 - [ ] Provar instal·lació, actualitzacions, rendiment i recuperació.
 
+## Desenvolupament actual
+
+La primera estructura de desenvolupament ja està al repositori:
+
+- Perfil inicial d'Archiso a `archiso/`.
+- Llista inicial de paquets per a la ISO x86_64.
+- Configuracions inicials de Hyprland, Waybar, Foot i Fish.
+- Configuració inicial de SDDM per a la sessió live de desenvolupament.
+- Script `build.sh` per executar la construcció amb `mkarchiso`.
+- `.gitignore` per excloure els directoris de treball i les ISO generades.
+
+Aquesta estructura és un **bootstrap inicial**, encara no una ISO validada. Encara cal revisar el perfil amb la versió actual d'Archiso, comprovar la disponibilitat dels paquets i fer una construcció i arrencada de prova en una màquina virtual.
+
 ## Estat del projecte
 
-Nullbyte és en fase inicial. Les funcionalitats descrites són objectius de disseny, no funcionalitats ja implementades. Les decisions tècniques definitives es prendran durant el desenvolupament i les proves.
+Nullbyte continua en fase inicial. Les configuracions pujades són una primera base de desenvolupament, no una versió estable ni una ISO provada. Les funcionalitats descrites com a objectius encara s'han d'implementar i validar.
 
 ---
 
