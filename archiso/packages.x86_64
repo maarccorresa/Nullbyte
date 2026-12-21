@@ -1,0 +1,37 @@
+# Nullbyte graphical base
+base
+linux
+linux-firmware
+amd-ucode
+archiso
+networkmanager
+sudo
+fish
+
+# Wayland desktop
+hyprland
+sddm
+waybar
+rofi
+foot
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+polkit
+qt6-wayland
+xorg-xwayland
+
+# Audio
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+
+# Graphics, fonts and basic utilities
+mesa
+noto-fonts
+noto-fonts-emoji
+ttf-dejavu
+ttf-liberation
+git
+vim
+nano
