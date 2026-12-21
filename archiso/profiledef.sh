@@ -18,4 +18,5 @@ airootfs_image_tool_options=(-comp xz -Xbcj x86)
 
 file_permissions=(
   ["/root"]="0:0:750"
+  ["/root/customize_airootfs.sh"]="0:0:755"
 )
